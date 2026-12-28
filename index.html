@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Salma Abdelaleem | AI &amp; Software Engineer</title>
+  <meta name="description" content="Salma Abdelaleem, AI &amp; Software Engineer. Raw data goes in. Software that thinks comes out.">
+  <meta property="og:title" content="Salma Abdelaleem | AI &amp; Software Engineer">
+  <meta property="og:description" content="AI &amp; Software Engineer. Raw data goes in. Software that thinks comes out.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://salma3bdelaleem.github.io/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    // Runs before first paint, so the page never flashes the wrong theme.
+    (function () {
+      var root = document.documentElement, saved = null;
+      try { saved = localStorage.getItem('theme'); } catch (e) {}
+      root.dataset.theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Egyptian+Hieroglyphs&text=%F0%93%8B%B9%F0%93%87%B3%F0%93%86%A3%F0%93%82%80%F0%93%85%93%F0%93%88%96%F0%93%8F%A5%F0%93%8E%9F%F0%93%8D%91%F0%93%8B%B4&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#projects">Skip to the projects</a>
+  <header class="top">
+    <a class="brand" href="#about">Salma Abdelaleem</a>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#technologies">Technologies</a>
+      <a href="#training">Courses</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="theme" type="button" id="theme" aria-label="Switch between light and dark"></button>
+  </header>
+
+  <main>
+    <!-- About -->
+    <section class="fan" id="about" aria-labelledby="name">
+      <div class="hub">
+        <img class="me" src="img/salma.jpg" alt="Salma Abdelaleem" width="800" height="1000">
+        <h1 id="name"></h1>
+        <p class="role" id="role"></p>
+        <p class="lead" id="lead"></p>
+        <p class="ways"><a class="btn main" href="#projects">See the projects</a><a class="btn" href="#contact">Get in touch</a></p>
+      </div>
+      <ul class="ends" id="about-ends"></ul>
+    </section>
+
+    <!-- The projects: one workflow each -->
+    <section class="work" id="projects" aria-labelledby="projects-title">
+      <div class="intro"><h2 id="projects-title"></h2><p id="projects-line"></p></div>
+      <div class="boards" id="boards"></div>
+    </section>
+
+    <!-- Technologies, then courses and competitions -->
+    <div class="boards" id="more"></div>
+
+    <!-- Contact -->
+    <section class="fan" id="contact" aria-labelledby="contact-title">
+      <div class="hub"><h2 id="contact-title"></h2><p class="lead" id="contact-line"></p></div>
+      <ul class="ends" id="contact-ends"></ul>
+    </section>
+  </main>
+
+  <dialog id="details" aria-labelledby="details-title">
+    <div class="sheet-top"><div><h2 id="details-title"></h2><p id="details-kind"></p></div><button class="theme" type="button" id="details-close" aria-label="Close"></button></div>
+    <div class="more" id="details-body"></div>
+  </dialog>
+  <noscript><p class="no-js">This page needs JavaScript. You can also find my work on <a href="https://github.com/Salma3bdelaleem">GitHub</a>, or email salma3bdelaleem@gmail.com.</p></noscript>
+
+  <script defer src="js/content.js"></script>
+  <script defer src="js/icons.js"></script>
+  <script defer src="js/outputs.js"></script>
+  <script defer src="js/live.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>
